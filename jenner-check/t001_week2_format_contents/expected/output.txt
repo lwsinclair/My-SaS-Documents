@@ -1,0 +1,45 @@
+
+  Obs      CITY
+-----  --------
+    1  Ankara
+    2  Adana
+    3  Cankiri
+    4  Istanbul
+
+  Obs    Name  Department  Annual Salary
+-----  ------  ----------  -------------
+    1  Ahmet   IT                $75,000
+    2  Ayse    HR                $68,000
+    3  Mehmet  Sales             $82,000
+
+  Name  Department  Annual Salary
+------  ----------  -------------
+Ahmet   IT                $75,000
+Ayse    HR                $68,000
+Mehmet  Sales             $82,000
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: employees
+Observations:  3
+Variables:     3
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format     Label
+---  ----------  ----  -----  ---------  -------------
+  1  Department  Char     15             Department
+  2  Name        Char     20             Name
+  3  Salary       Num      8  DOLLAR12.  Annual Salary
+
+-------------------------------------------------------------------------------
+
+
+  Obs    NAME  DEPARTMENT   SALARY
+-----  ------  ----------  -------
+    1  Ayse    HR          $68,000
+    2  Ahmet   IT          $75,000
+    3  Mehmet  Sales       $82,000
+

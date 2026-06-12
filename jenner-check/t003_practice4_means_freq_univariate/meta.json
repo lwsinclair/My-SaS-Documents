@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_practice4_means_freq_univariate",
+  "source_file": "Week-04/practice-4.sas",
+  "source_blob_sha": "076f36f11068f1d9f60e07d5f826787b233e4648",
+  "source_commit": "8a7938966f78d4e20436371c9cbf2c9a859033e6",
+  "tier": "real_data",
+  "notes": "PROC MEANS + PROC FREQ + PROC UNIVARIATE on salary data with one missing value, plus a missing-flag DATA step. Verbatim author script; no edits."
+}

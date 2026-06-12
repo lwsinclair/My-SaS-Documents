@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_week3_merge",
+  "source_file": "Week-03/week-3.sas",
+  "source_blob_sha": "c9e8e197340b9523360cfc3e64249bc5a6fff0ff",
+  "source_commit": "8a7938966f78d4e20436371c9cbf2c9a859033e6",
+  "tier": "real_data",
+  "notes": "IF/ELSE IF/AND classification + SET concatenation + PROC SORT + MERGE BY Name on inline DATALINES. Verbatim author script; no edits."
+}

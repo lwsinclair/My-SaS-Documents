@@ -1,0 +1,29 @@
+
+  Obs    NAME  AGE  GRADE     STATUS
+-----  ------  ---  -----  ---------
+    1  Ali      20     90  Excellent
+    2  Ayse     23     35  Low
+    3  Mehmet   19     60  Low
+    4  Ece      21     78  Good
+
+  Obs    NAME  SALESAMOUNT      FLAG
+-----  ------  -----------  --------
+    1  Ali            5000  OK
+    2  Ayse              .  Missiing
+    3  Mehmet         2500  Low
+    4  Ece            7000  OK
+    5  Can               .  Missiing
+
+  Obs    NAME  GRADE
+-----  ------  -----
+    1  Ali        85
+    2  Ayse       90
+    3  Mehmet     78
+    4  Ece        88
+
+  Obs    NAME  AGE  SCORE
+-----  ------  ---  -----
+    1  Ali      20     88
+    2  Ayse     21     92
+    3  Mehmet   19     75
+

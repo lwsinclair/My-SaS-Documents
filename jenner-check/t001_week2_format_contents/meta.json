@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_week2_format_contents",
+  "source_file": "Week-02/week-2.sas",
+  "source_blob_sha": "2382c079bc9ebba2121b864dd39506829a3c09d3",
+  "source_commit": "8a7938966f78d4e20436371c9cbf2c9a859033e6",
+  "tier": "real_data",
+  "notes": "LENGTH/LABEL/FORMAT dollar12. + PROC PRINT (label,noobs,var) + PROC CONTENTS + PROC SORT on inline DATALINES employee/cities data. Verbatim author script; no edits."
+}

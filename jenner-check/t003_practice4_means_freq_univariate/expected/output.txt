@@ -1,0 +1,81 @@
+
+  Obs    NAME  DEPARTMENT  SALARY
+-----  ------  ----------  ------
+    1  Ali     IT            7000
+    2  Ayse    HR            8000
+    3  Mehmet  Sales            .
+    4  Ece     Sales        12000
+    5  Can     IT            3000
+    6  Zeynep  HR            7500
+
+                                                  The MEANS Procedure
+
+ Variable        N             Mean          Std Dev          Minimum           Maximum
+ --------------------------------------------------------------------------------------
+ Salary          5     7500.0000000     3201.5621187     3000.0000000     12000.0000000
+ --------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+SalaryFlag    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Available             5     83.33            5        83.33
+Missing               1     16.67            6       100.00
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Salary
+
+                                                        Moments
+
+N                                  5    Sum Weights                        5
+Mean                     7500.000000    Sum Observations        37500.000000
+Std Deviation            3201.562119    Variance              10250000.000000
+Skewness                    0.000000    Kurtosis                    1.759072
+Uncorrected SS        322250000.000000    Corrected SS          41000000.000000
+Coeff Variation            42.687495    Std Error Mean           1431.782106
+
+             Basic Statistical Measures              
+
+Location               Variability                   
+--------  -----------  -------------  ---------------
+Mean      7500.000000  Std Deviation      3201.562119
+Median    7500.000000  Variance       10250000.000000
+Mode      3000.000000  Range              9000.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       3000.000000
+1%           3000.000000
+5%           3000.000000
+10%          3000.000000
+25% Q1       7000.000000
+50% Median   7500.000000
+75% Q3       8000.000000
+90%         12000.000000
+95%         12000.000000
+99%         12000.000000
+100% Max    12000.000000
+
+             Extreme Observations             
+
+Lowest                  Highest               
+--------  ------------  --------  ------------
+Value      3000.000000  Value      3000.000000
+Value      7000.000000  Value      7000.000000
+Value      7500.000000  Value      7500.000000
+Value      8000.000000  Value      8000.000000
+Value     12000.000000  Value     12000.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         5.238227218  0.006347934
+Sign                      2.5    0.0625
+Signed Rank                15  0.04311431
+

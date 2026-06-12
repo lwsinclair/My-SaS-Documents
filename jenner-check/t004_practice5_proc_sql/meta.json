@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_practice5_proc_sql",
+  "source_file": "Week-05/practice-5.sas",
+  "source_blob_sha": "041de84558ac2be0d7264480d60961c8386cf7fc",
+  "source_commit": "8a7938966f78d4e20436371c9cbf2c9a859033e6",
+  "tier": "real_data",
+  "notes": "PROC SQL: SELECT, WHERE IS NOT NULL, ORDER BY DESC, GROUP BY with COUNT(*) and AVG(Salary) on inline DATALINES employee data. Verbatim author script; no edits."
+}

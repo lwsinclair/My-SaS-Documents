@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T19:37:50.211838Z",
+  "_captured_run_id": "r_019ebd57344d7703b00af31b49aff220",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote salary_analysis (6 rows, 3 columns).",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: Wrote salary_flagged (6 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

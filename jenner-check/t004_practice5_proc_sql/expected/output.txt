@@ -1,0 +1,30 @@
+  Name  Department   Salary
+------  ----------  -------
+   Ali          IT   7000.0
+  Ayse          HR   8000.0
+Mehmet       Sales   9000.0
+   Ece       Sales  12000.0
+   Can          IT   3000.0
+Zeynep          HR   7500.0
+  Bora          IT         
+  Name  Department   Salary
+------  ----------  -------
+   Ali          IT   7000.0
+  Ayse          HR   8000.0
+Mehmet       Sales   9000.0
+   Ece       Sales  12000.0
+   Can          IT   3000.0
+Zeynep          HR   7500.0
+  Name  Department   Salary
+------  ----------  -------
+   Ece       Sales  12000.0
+Mehmet       Sales   9000.0
+  Ayse          HR   8000.0
+Zeynep          HR   7500.0
+   Ali          IT   7000.0
+   Can          IT   3000.0
+Department  EmpCount  AvgSalary
+----------  --------  ---------
+     Sales         2    10500.0
+        HR         2     7750.0
+        IT         2     5000.0

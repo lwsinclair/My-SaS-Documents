@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T19:37:56.520925Z",
+  "_captured_run_id": "r_019ebd57512976b3bd48eaf80df8c68b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote emp (7 rows, 4 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
